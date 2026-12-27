@@ -5,10 +5,10 @@ ROOT = Path(__file__).parent
 SITE = 'https://pongthru.github.io'
 REPO = 'https://github.com/pongthru/pongthru'
 PAGES = {
-    'index': ('pongthru: all your chats, one table', 'Keep several Slack, WhatsApp, Telegram, Messenger, Teams and Zalo accounts in one Mac app, and answer them from your iPhone.', '/'),
+    'index': ('pongthru: all your chats, one table', 'Keep several Slack, WhatsApp, Telegram, Messenger, Teams and Zalo accounts in one desktop app, and answer them from your iPhone.', '/'),
     'privacy': ('Privacy | pongthru', 'What pongthru keeps, what leaves your devices, and how to delete it.', '/privacy'),
-    'terms': ('Terms | pongthru', 'The terms for using pongthru on the Mac and iPhone.', '/terms'),
-    'support': ('Help | pongthru', 'Get help with pongthru on the Mac and iPhone.', '/support'),
+    'terms': ('Terms | pongthru', 'The terms for using pongthru on your computer and iPhone.', '/terms'),
+    'support': ('Help | pongthru', 'Get help with pongthru on your computer and iPhone.', '/support'),
     '404': ('Page not found | pongthru', 'This page does not exist.', '/404'),
 }
 FRAME = '''<!doctype html>
