@@ -1,67 +1,95 @@
-<div class="wrap">
-<div class="hero">
+<div class="wrap hero">
 <h1>All your chats, one table.</h1>
-<p>pongthru keeps your chat accounts side by side in one desktop app, even several on the same service. Answer them from your iPhone when you’re away.</p>
-<div class="actions">
-<a class="button" href="{repo}/releases/latest/download/pongthru-latest.dmg">Download for Mac</a>
-<a class="button" href="{repo}/releases/latest/download/pongthru-latest.exe">Download for Windows</a>
-<a class="button" href="{repo}/releases/latest/download/pongthru-latest.AppImage">Download for Linux</a>
-<span>Free for 3 accounts. $19 a year for as many as you like. The iPhone app is coming, and will be free. <a href="/support#install">What you need, and how to install</a></span>
-</div>
+<p>pongthru keeps your chat accounts side by side in one desktop app, even several on the same service. Soon, you can answer them from your iPhone too.</p>
+{downloads}
+<p class="small">Free for 3 accounts. $19 a year for as many as you like. <a href="/support#install">What you need, and how to install</a></p>
 </div>
 
-<div class="table" role="group" aria-label="An example: four accounts on the left, their chats in one list on the right">
-<div class="half">
-<h2>Your accounts</h2>
-<ul class="accounts">
-<li>WhatsApp <span>Shop</span></li>
-<li>WhatsApp <span>Personal</span></li>
-<li>Slack <span>Client A</span></li>
-<li>Telegram <span>Suppliers</span></li>
-</ul>
-</div>
-<div class="half">
-<h2>One list on your iPhone</h2>
-<ul class="inbox">
-<li><small>WhatsApp · Shop</small><strong>Maya</strong><p>Is the blue one still in stock?</p></li>
-<li><small>Slack · Client A</small><strong>#launch</strong><p>Final copy is in. Can you check it?</p></li>
-<li><small>Telegram · Suppliers</small><strong>Print shop</strong><p>Your boxes are ready to collect.</p></li>
-<li><small>WhatsApp · Personal</small><strong>Dad</strong><p>Dinner on Sunday?</p></li>
-</ul>
-</div>
+<div class="wide">
+<div class="table">
+<div class="mac">{shot:mac-whatsapp|pongthru on a Mac. Four accounts stand in a bar on the left: two on WhatsApp, one on Slack and one on Telegram. The WhatsApp account called Shop is open on a chat with Maya, who asks if a blue mug is still in stock.|first}</div>
+<div class="phone">{shot:phone-list|The iPhone app, with chats from WhatsApp and Slack in one list. Maya’s message is at the top.|first}</div>
 <div class="ball" aria-hidden="true"></div>
 </div>
+<p class="caption">The people and messages in these pictures are made up.</p>
 </div>
 
-<section><div class="wrap">
-<h2>Made for more than one account</h2>
-<div class="cols">
-<div><h3>Add the same service twice</h3><p>Each account has its own sign-in, so work, shop and personal stay apart. Three accounts are free, and a subscription takes the limit away.</p></div>
-<div><h3>The real pages</h3><p>You use each service’s own web page on your computer, not a copy of it, so it looks and works the way you know.</p></div>
-<div><h3>You write every message</h3><p>A reply is sent only when you press Send, to one chat at a time. pongthru never sends one twice by itself.</p></div>
+<section><div class="wrap split">
+<div>
+<h2>Add the same service twice</h2>
+<p>Each account has its own sign-in, so work, shop and personal stay apart. Give each one a name, and drag them into the order you like.</p>
+<p>You use each service’s own web page, not a copy of it, so it looks and works the way you know.</p>
+</div>
+<div class="stack">
+<div>{shot:mac-telegram|A Telegram account called Suppliers, open in pongthru.}</div>
+<div>{shot:mac-slack|A Slack account called Client A, open in pongthru on the launch channel.}</div>
 </div>
 </div></section>
 
-<section id="sites"><div class="wrap">
-<h2>Which chat sites work</h2>
-<p class="lead">There are two levels, depending on whether pongthru can read a site’s chats or only open it.</p>
-<div class="cols">
-<div><h3>On your computer and iPhone</h3><p>Slack, WhatsApp, Telegram, Messenger, Microsoft Teams and Zalo. Their chats join the list and alerts on your iPhone, and you can reply from there.</p></div>
-<div><h3>On your computer only</h3><p>Google Chat, Webex, Element and Snapchat, plus most other chats with a web page, such as Mattermost or Rocket.Chat: add them by address.</p></div>
-<div><h3>Not possible</h3><p>Signal and iMessage have no web version, so pongthru can’t open them. Voice and video calls don’t work inside pongthru on any site.</p></div>
+<section id="iphone"><div class="wrap">
+<p class="tag">Coming soon to the App Store</p>
+<h2>Answer from your iPhone</h2>
+<p class="lead">Your chats in one list, newest first. Read a chat, see its pictures, and reply, even in a Slack thread. The iPhone connects to pongthru on your own computer. The app will be free.</p>
+<div class="phones" role="group" aria-label="The iPhone app" tabindex="0">
+<div class="phone">{shot:phone-list|The iPhone app’s list of chats from several accounts.}</div>
+<div class="phone">{shot:phone-maya|A WhatsApp chat with Maya in the iPhone app, with her photo of a blue mug.}</div>
+<div class="phone">{shot:phone-launch|The Slack channel launch in the iPhone app, with a thread under one message.}</div>
 </div>
 </div></section>
 
 <section><div class="wrap">
 <h2>Your messages don’t pass through us</h2>
-<p class="lead">There is no pongthru account and no pongthru server. Your sign-ins stay on your computer, and your iPhone connects straight to it over your own private Tailscale network. pongthru has no ads and no analytics. <a href="/privacy">Read the privacy policy</a></p>
+<div class="cols">
+<div><h3>No pongthru account</h3><p>There is no pongthru server that sees your chats. Your sign-ins stay on your computer.</p></div>
+<div><h3>You write every message</h3><p>A reply is sent only when you press Send, to one chat at a time. pongthru never sends one twice by itself.</p></div>
+<div><h3>No ads, no analytics</h3><p>Your iPhone connects straight to your computer over your own private Tailscale network. <a href="/privacy">Read the privacy policy</a></p></div>
+</div>
+</div></section>
+
+<section id="sites"><div class="wrap">
+<h2>Which chat sites work</h2>
+<p class="lead">It depends on whether pongthru can read a site’s chats or only open it.</p>
+<div class="cols">
+<div><h3>On your computer and iPhone</h3><ul><li>Slack</li><li>WhatsApp</li><li>Telegram</li><li>Messenger</li><li>Microsoft Teams</li><li>Zalo</li></ul></div>
+<div><h3>On your computer only</h3><ul><li>Google Chat</li><li>Webex</li><li>Element</li><li>Snapchat</li><li>Most other chats with a web page, such as Mattermost or Rocket.Chat, added by address</li></ul></div>
+<div><h3>Not possible</h3><ul><li>Signal and iMessage, which have no web version</li><li>Voice and video calls inside pongthru, on any site</li></ul></div>
+</div>
+</div></section>
+
+<section id="price"><div class="wrap">
+<h2>Price</h2>
+<div class="prices">
+<div><h3>Free</h3><p class="amount">$0</p><ul><li>3 accounts, on any sites</li><li>Mac, Windows and Linux</li><li>The iPhone app, when it is out</li></ul></div>
+<div><h3>Subscription</h3><p class="amount">$19 <span>a year</span></p><ul><li>As many accounts as you like</li><li>One key for up to 5 computers</li><li>If it ends, extra accounts are paused, not removed</li></ul></div>
+</div>
+<p class="lead">Start free. When you add a fourth account, pongthru shows you how to subscribe. Polar handles the payment. <a href="/support#price">More about the price</a></p>
 </div></section>
 
 <section id="know"><div class="wrap">
 <h2>Before you start</h2>
 <div class="cols">
-<div><h3>Your computer has to stay awake</h3><p>The iPhone app reads and replies through pongthru on your computer. If the computer is asleep or off, the iPhone can’t reach your chats.</p></div>
-<div><h3>You need Tailscale for the iPhone</h3><p>Both devices must be signed in to the same Tailscale network. The desktop app works without it.</p></div>
 <div><h3>A service could limit your account</h3><p>Some chat services don’t allow other apps to read or send for you, and could limit or lock an account. Decide whether that risk is right for yours.</p></div>
+<div><h3>Your computer has to stay awake</h3><p>The iPhone app reads and replies through pongthru on your computer. If the computer is asleep or off, the iPhone can’t reach your chats.</p></div>
+<div><h3>The iPhone needs Tailscale</h3><p>Both devices must be signed in to the same Tailscale network. The desktop app works without it.</p></div>
 </div>
 </div></section>
+
+<section><div class="wrap last">
+<h2>Put them on one table</h2>
+{downloads}
+<p class="small">Mac with Apple silicon and macOS 13 or later, Windows 10 or 11, or 64-bit Linux.</p>
+</div></section>
+<script>
+(function () {
+	var agent = navigator.userAgent;
+	if (/iPhone|iPad|Android/.test(agent) || navigator.maxTouchPoints > 1 && /Mac/.test(agent)) return;
+	var os = /Mac/.test(agent) ? 'mac' : /Windows/.test(agent) ? 'windows' : /Linux/.test(agent) ? 'linux' : '';
+	if (!os) return;
+	document.querySelectorAll('.actions').forEach(function (all) {
+		var mine = all.querySelector('[data-os="' + os + '"]');
+		all.prepend(mine);
+		all.classList.add('chosen');
+		mine.classList.add('mine');
+	});
+})();
+</script>

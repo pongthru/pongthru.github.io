@@ -118,90 +118,166 @@ nav a:hover {
 	font-size: 15px;
 }
 
-/* A table seen from above: accounts on one side, one list on the other. */
+/* A table seen from above, with the Mac on one side of the net and the iPhone on the other. */
+.wide {
+	width: min(100% - 40px, 1240px);
+	margin-inline: auto;
+}
 .table {
 	position: relative;
 	display: grid;
-	grid-template-columns: 1fr 1fr;
+	grid-template-columns: 1fr 24%;
+	gap: 7%;
+	align-items: center;
+	padding: 5% 5%;
 	background: var(--table);
-	border-radius: 20px;
-	padding: 14px;
-	color: #fff;
+	border-radius: 24px;
+	overflow: hidden;
 }
 .table::before {
 	content: '';
 	position: absolute;
 	inset: 14px;
-	border: 3px solid rgb(255 255 255 / 88%);
-	border-radius: 4px;
-	pointer-events: none;
+	border: 3px solid rgb(255 255 255 / 80%);
+	border-radius: 6px;
 }
-.half {
-	padding: 40px 44px;
-	min-width: 0;
-	display: flex;
-	flex-direction: column;
-	justify-content: center;
-	gap: 12px;
-}
-.half + .half {
-	border-left: 3px dashed rgb(255 255 255 / 60%);
-}
-.half h2 {
-	font-size: 17px;
-	letter-spacing: 0;
-	color: #a9c1ff;
-	margin-bottom: 4px;
-}
-.half ul {
-	list-style: none;
-	margin: 0;
-	padding: 0;
-}
-.accounts li {
-	display: flex;
-	justify-content: space-between;
-	gap: 12px;
-	padding: 9px 0;
-	border-bottom: 1px solid rgb(255 255 255 / 16%);
-}
-.accounts li:last-child {
-	border: 0;
-}
-.accounts span {
-	color: #a9c1ff;
-}
-.inbox {
-	background: #fff;
-	color: #16181d;
-	border-radius: 14px;
-	overflow: hidden;
-}
-.inbox li {
-	padding: 11px 16px;
-	font-size: 15px;
-	line-height: 1.4;
-	border-bottom: 1px solid #e6e9f0;
-}
-.inbox li:last-child {
-	border: 0;
-}
-.inbox small {
-	float: right;
-	font-size: 13px;
-	color: #5b6270;
-}
-.inbox p {
-	margin: 0;
-	color: #5b6270;
-	overflow: hidden;
-	white-space: nowrap;
-	text-overflow: ellipsis;
-}
-.ball {
+.table::after {
+	content: '';
 	position: absolute;
-	left: 50%;
-	top: 50%;
+	top: 14px;
+	bottom: 14px;
+	left: 69.6%;
+	border-left: 3px dashed rgb(255 255 255 / 55%);
+}
+.table > * {
+	position: relative;
+	z-index: 1;
+}
+main picture {
+	display: block;
+}
+main picture img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+.mac img,
+.stack img {
+	border-radius: 1.1% / 1.65%;
+	box-shadow: 0 0 0 1px rgb(0 0 0 / 12%), 0 24px 50px rgb(3 8 24 / 45%);
+}
+.phone img {
+	border: 7px solid #0a0c12;
+	border-radius: 13% / 6.2%;
+	background: #0a0c12;
+	box-shadow: 0 0 0 1px #4a5266, 0 20px 44px rgb(3 8 24 / 45%);
+}
+.caption,
+.small {
+	font-size: 15px;
+	color: var(--muted);
+}
+.hero .small {
+	max-width: none;
+	margin-top: 16px;
+	font-size: 15px;
+}
+.caption {
+	text-align: center;
+	margin: 14px 0 0;
+}
+.chosen .button:not(.mine) {
+	padding-inline: 0;
+	background: none;
+	color: var(--link);
+	font-weight: 500;
+	text-decoration: underline;
+}
+.get {
+	color: var(--link);
+	font-weight: 600;
+}
+.split {
+	display: grid;
+	grid-template-columns: 2fr 3fr;
+	gap: 40px 56px;
+	align-items: center;
+}
+.split p {
+	color: var(--muted);
+	margin: 16px 0 0;
+}
+.stack {
+	display: grid;
+	padding-bottom: 12%;
+}
+.stack > div {
+	grid-area: 1 / 1;
+	width: 88%;
+}
+.stack > div + div {
+	margin: 14% 0 0 12%;
+}
+.stack img {
+	box-shadow: 0 0 0 1px rgb(0 0 0 / 14%), 0 14px 34px rgb(3 8 24 / 26%);
+}
+.tag {
+	display: inline-block;
+	margin: 0 0 14px;
+	padding: 3px 12px;
+	border-radius: 99px;
+	background: var(--orange);
+	color: #10204a;
+	font-size: 14px;
+	font-weight: 600;
+}
+.phones {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 270px));
+	justify-content: space-between;
+	gap: 24px;
+	margin-top: 44px;
+}
+.phones .phone:nth-child(2) {
+	margin-top: 36px;
+}
+.cols ul,
+.prices ul {
+	margin: 12px 0 0;
+	padding-left: 20px;
+	color: var(--muted);
+}
+.prices {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+	gap: 24px;
+	margin: 32px 0 28px;
+}
+.prices > div {
+	padding: 28px 30px;
+	border: 2px solid var(--line);
+	border-radius: 18px;
+}
+.prices > div + div {
+	border-color: var(--link);
+}
+.prices h3 {
+	font-size: 20px;
+}
+.amount {
+	margin: 6px 0 0;
+	font: 600 46px/1.1 Outfit, system-ui, sans-serif;
+	letter-spacing: -0.03em;
+}
+.amount span {
+	font-size: 20px;
+	letter-spacing: 0;
+	color: var(--muted);
+}
+.table .ball {
+	position: absolute;
+	left: 69.7%;
+	top: 34%;
 	width: 26px;
 	height: 26px;
 	margin: -13px;
@@ -291,17 +367,48 @@ footer p {
 	.hero {
 		padding: 28px 0 36px;
 	}
-	.table {
+	.split {
 		grid-template-columns: 1fr;
 	}
-	.half {
-		padding: 30px 24px;
+	.phones {
+		display: flex;
+		overflow-x: auto;
+		scroll-snap-type: x mandatory;
+		margin-inline: -20px;
+		padding: 4px 20px 30px;
 	}
-	.half + .half {
+	.phones .phone {
+		flex: 0 0 62%;
+		scroll-snap-align: center;
+	}
+	.phones .phone:nth-child(2) {
+		margin-top: 0;
+	}
+	.phones .phone img {
+		box-shadow: 0 0 0 1px #4a5266;
+	}
+	.chosen {
+		gap: 0 22px;
+	}
+	.table {
+		grid-template-columns: 1fr;
+		padding: 40px 28px;
+		gap: 64px;
+	}
+	.table::after {
+		top: auto;
+		bottom: auto;
+		left: 14px;
+		right: 14px;
 		border-left: 0;
-		border-top: 3px dashed rgb(255 255 255 / 60%);
+		border-top: 3px dashed rgb(255 255 255 / 55%);
+		top: calc(40px + (100vw - 96px) * 0.667 + 30px);
 	}
-	.ball {
+	.table .phone {
+		width: 62%;
+		margin-inline: auto;
+	}
+	.table .ball {
 		display: none;
 	}
 	section {

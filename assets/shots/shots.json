@@ -1,0 +1,53 @@
+{
+	"mac-whatsapp": {
+		"widths": [
+			720,
+			1200,
+			1800
+		],
+		"height": 1200,
+		"dark": true
+	},
+	"mac-slack": {
+		"widths": [
+			720,
+			1200,
+			1800
+		],
+		"height": 1200,
+		"dark": false
+	},
+	"mac-telegram": {
+		"widths": [
+			720,
+			1200,
+			1800
+		],
+		"height": 1200,
+		"dark": false
+	},
+	"phone-list": {
+		"widths": [
+			360,
+			640
+		],
+		"height": 1392,
+		"dark": true
+	},
+	"phone-maya": {
+		"widths": [
+			360,
+			640
+		],
+		"height": 1392,
+		"dark": true
+	},
+	"phone-launch": {
+		"widths": [
+			360,
+			640
+		],
+		"height": 1392,
+		"dark": true
+	}
+}
