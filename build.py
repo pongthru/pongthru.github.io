@@ -13,6 +13,7 @@ PAGES = {
     'privacy': ('Privacy | pongthru', 'What pongthru keeps, what leaves your devices, and how to delete it.', '/privacy'),
     'terms': ('Terms | pongthru', 'The terms for using pongthru on your computer and iPhone.', '/terms'),
     'support': ('Help | pongthru', 'Get help with pongthru on your computer and iPhone.', '/support'),
+    'tailscale': ('Connect your iPhone | pongthru', 'How to set up Tailscale so that pongthru on your iPhone can reach your computer.', '/tailscale'),
     '404': ('Page not found | pongthru', 'This page does not exist.', '/404'),
 }
 FRAME = '''<!doctype html>

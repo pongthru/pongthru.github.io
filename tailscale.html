@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Connect your iPhone | pongthru</title>
+<meta name="description" content="How to set up Tailscale so that pongthru on your iPhone can reach your computer.">
+<link rel="canonical" href="https://pongthru.github.io/tailscale">
+<meta property="og:title" content="Connect your iPhone | pongthru">
+<meta property="og:description" content="How to set up Tailscale so that pongthru on your iPhone can reach your computer.">
+<meta property="og:url" content="https://pongthru.github.io/tailscale">
+<meta property="og:image" content="https://pongthru.github.io/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/pongthru-icon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/pongthru-icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><div class="wrap">
+<a href="/"><picture><source srcset="/assets/pongthru-logo-dark.svg" media="(prefers-color-scheme: dark)"><img src="/assets/pongthru-logo.svg" alt="pongthru home" width="151" height="34"></picture></a>
+<nav aria-label="Main"><a href="/#sites">Chat sites</a><a href="/support">Help</a><a class="get" href="/#download">Download</a></nav>
+</div></header>
+<main>
+<div class="wrap doc">
+<h1>Connect your iPhone with Tailscale</h1>
+<p>pongthru has no server, so the iPhone reaches your computer over a private network that both are on. That network is Tailscale, which you install yourself. The desktop app alone doesn’t need it.</p>
+
+<h2 id="need">What you need</h2>
+<ul>
+<li>pongthru on your computer, with at least one chat account signed in, and <a href="https://apps.apple.com/us/app/pongthru-all-your-chats/id6853116105">pongthru on your iPhone</a>.</li>
+<li>A Tailscale account. Its <a href="https://tailscale.com/pricing">Personal plan</a> is free for non-commercial use.</li>
+</ul>
+
+<h2 id="setup">Set up Tailscale</h2>
+<ol>
+<li><strong>On the computer,</strong> install Tailscale for <a href="https://tailscale.com/docs/install/mac">Mac</a>, <a href="https://tailscale.com/docs/install/windows">Windows</a> or <a href="https://tailscale.com/docs/install/linux">Linux</a>, allow what it asks for, and sign in.</li>
+<li><strong>On the iPhone,</strong> <a href="https://tailscale.com/docs/install/ios">install Tailscale</a> from the App Store, allow the VPN configuration, and sign in with the same account.</li>
+<li><strong>Leave MagicDNS on.</strong> The iPhone finds the computer by its Tailscale name. <a href="https://tailscale.com/docs/features/magicdns">MagicDNS</a> is on in new Tailscale accounts.</li>
+</ol>
+
+<h2 id="pair">Pair the iPhone</h2>
+<ol>
+<li>In pongthru on the computer, open <strong>Settings</strong> and turn on <strong>Use pongthru from your phone</strong>.</li>
+<li>Press <strong>Show code</strong>.</li>
+<li>Scan the code with pongthru on the iPhone. If you can’t scan, open <strong>Can’t scan?</strong> under the code and type the computer name and the code.</li>
+</ol>
+<p>Under <strong>Show on your phone</strong>, in the same place, turn off any account you want to keep off the iPhone.</p>
+
+<h2 id="ready">Keep it reachable</h2>
+<ul>
+<li><strong>Keep the computer awake and pongthru open.</strong> A computer that is asleep or off can’t be reached. <strong>Open pongthru when you log in</strong>, in Settings, helps after a restart.</li>
+<li><strong>Keep Tailscale on, on both.</strong> On the iPhone, <a href="https://tailscale.com/docs/features/client/ios-vpn-on-demand">VPN On Demand</a> in Tailscale’s settings turns it on by itself.</li>
+<li><strong>Stop the computer’s sign-in from running out.</strong> Tailscale asks each device to sign in again, by default after 180 days. You can <a href="https://tailscale.com/docs/features/access-control/key-expiry">turn that off for the computer</a>.</li>
+</ul>
+
+<h2 id="trouble">If it does not connect</h2>
+<ul>
+<li>Check that Tailscale is on, on both devices, and that both are signed in to the same account.</li>
+<li>Check that the computer is awake and that pongthru is open on it.</li>
+<li>Look at <strong>Settings</strong> in pongthru on the computer. Under <strong>Phone</strong> it says what is missing, such as Tailscale, MagicDNS, or a firewall that blocks pongthru.</li>
+<li>On a Mac with the firewall on, open System Settings, Network, Firewall, Options, and allow incoming connections for pongthru.</li>
+</ul>
+<p>Still stuck? Write to <a href="mailto:pong@plainlab.dev">pong@plainlab.dev</a>.</p>
+</div>
+</main>
+<footer><div class="wrap">
+<span>pongthru</span>
+<nav aria-label="Footer"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="https://github.com/pongthru/pongthru/releases">Releases</a><a href="/support">Help</a></nav>
+<p>pongthru is independent. It is not made, endorsed or sponsored by any of the chat services it opens. Their names belong to their owners.</p>
+</div></footer>
+</body>
+</html>

@@ -353,10 +353,10 @@ footer p {
 	margin: 44px 0 0;
 }
 .doc p,
-.doc ul {
+.doc :is(ul, ol) {
 	margin: 12px 0 0;
 }
-.doc ul {
+.doc :is(ul, ol) {
 	padding-left: 22px;
 }
 .doc li + li {
