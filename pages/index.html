@@ -1,6 +1,6 @@
 <div class="wrap hero">
 <h1>All your chats, one table.</h1>
-<p>pongthru keeps your chat accounts side by side in one desktop app, even several on the same service. Soon, you can answer them from your iPhone too.</p>
+<p>pongthru keeps your chat accounts side by side in one desktop app, even several on the same service. Answer them from your iPhone too.</p>
 {downloads}
 <p class="small">Free while in beta. <a href="/support#install">What you need, and how to install</a></p>
 </div>
@@ -27,9 +27,10 @@
 </div></section>
 
 <section id="iphone"><div class="wrap">
-<p class="tag">Coming soon to the App Store</p>
+<p class="tag">On the App Store</p>
 <h2>Answer from your iPhone</h2>
 <p class="lead">Your chats in one list, newest first. Read a chat, see its pictures, and reply, even in a Slack thread. The iPhone connects to pongthru on your own computer.</p>
+<div class="actions"><a class="button" href="https://apps.apple.com/us/app/pongthru-all-your-chats/id6853116105">Get it on the App Store</a><span>Free. It needs pongthru on your computer.</span></div>
 <div class="phones" role="group" aria-label="The iPhone app" tabindex="0">
 <div class="phone">{shot:phone-list|The iPhone app’s list of chats from several accounts.}</div>
 <div class="phone">{shot:phone-maya|A WhatsApp chat with Maya in the iPhone app, with her photo of a blue mug.}</div>
@@ -78,6 +79,7 @@
 	if (!os) return;
 	document.querySelectorAll('.actions').forEach(function (all) {
 		var mine = all.querySelector('[data-os="' + os + '"]');
+		if (!mine) return;
 		all.prepend(mine);
 		all.classList.add('chosen');
 		mine.classList.add('mine');
